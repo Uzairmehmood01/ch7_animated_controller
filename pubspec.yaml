@@ -1,0 +1,21 @@
+name: ch7_animation_controller
+description: A Flutter project demonstrating AnimationController.
+
+publish_to: 'none' # Remove this line if publishing to pub.dev
+version: 1.0.0+1
+
+environment:
+  sdk: ">=3.0.0 <4.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/images/balloon.jpg
